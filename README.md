@@ -1,2 +1,11 @@
-# zelda-alttp-coop
-Zelda: A Link to the Past – Co-op. Play the SNES campaign together with two players in local co-op. Unofficial multiplayer BPS patch.
+# Zelda: A Link to the Past – Co-op
+
+Play the original SNES campaign together on one screen. Each player controls a Link with their own hearts.
+
+**[Download the two-player beta](https://github.com/hannesmcmaster/zelda-alttp-coop/releases/tag/v0.1.0-beta.1)**
+
+Download the patch ZIP under **Assets** and extract it. Use Floating IPS (Flips) to apply the included BPS patch to your own unmodified USA Rev. 0 ROM (1,048,576 bytes, no copier header). Open the patched game in an SA-1 compatible emulator such as Mesen, or use a Super Nt with FXPAK Pro.
+
+During gameplay, press **L + R on controller 2** to join. Press **L + Down** to open co-op settings.
+
+This is an unofficial fan project. The release notes list known issues. To report a bug, please include the build, room, player and hardware or emulator you used.
