@@ -2,7 +2,7 @@
 
 Play the original SNES campaign together on one screen. Each player controls a Link with their own hearts.
 
-**[Download the latest two-player beta (v0.1.0-beta.2)](https://github.com/hannesmcmaster/zelda-alttp-coop/releases/tag/v0.1.0-beta.2)**
+**[Download the latest two-player beta](https://github.com/hannesmcmaster/zelda-alttp-coop/releases/latest)**
 
 Download the patch ZIP under **Assets** and extract it. Use Floating IPS (Flips) to apply the included BPS patch to your own unmodified USA Rev. 0 ROM (1,048,576 bytes, no copier header). Open the patched game in an SA-1 compatible emulator such as Mesen, or use a Super Nt with FXPAK Pro.
 
