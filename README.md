@@ -10,4 +10,6 @@ During gameplay, press **L + R on controller 2** to join. Press **L + Down** to 
 
 This is an unofficial fan project. The release notes list known issues. To [report a bug](https://github.com/hannesmcmaster/zelda-alttp-coop/issues), please include the build, room, player and hardware or emulator you used.
 
-The public reproducible SNES source snapshot currently corresponds to **v0.1.0-beta.1**. See [BUILD-SNES.md](BUILD-SNES.md) for build details.
+## SNES source code
+
+[Download the Beta 4 sources](v0.1.0-beta.4-snes-source.tar.xz) or read the [build instructions](BUILD-SNES.md). The source package requires your own copy of the US game.
