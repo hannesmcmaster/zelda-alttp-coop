@@ -10,6 +10,10 @@ During gameplay, press **L + R on controller 2** to join. Press **L + Down** to 
 
 This is an unofficial fan project. The release notes list known issues. To [report a bug](https://github.com/hannesmcmaster/zelda-alttp-coop/issues), please include the build, room, player and hardware or emulator you used.
 
+## 1.0 Beta 1
+
+Both players can pick up the flute. This update also fixes portal, camera and door problems, reduces flashes in dark rooms and improves co-op combat and scrolling. [Read the release notes](https://github.com/hannesmcmaster/zelda-alttp-coop/releases/tag/v1.0-beta.1).
+
 ## SNES source code
 
-[Download the Beta 4 sources](v0.1.0-beta.4-snes-source.tar.xz) or read the [build instructions](BUILD-SNES.md). The source package requires your own copy of the US game.
+[Download the 1.0 Beta 1 sources](v1.0-beta.1-snes-source.tar.xz) or read the [build instructions](BUILD-SNES.md). The source package requires your own copy of the US game.

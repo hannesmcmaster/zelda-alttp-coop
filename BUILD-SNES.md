@@ -1,10 +1,10 @@
-# Rebuild Zelda: A Link to the Past - Co-op, v0.1.0-beta.4
+# Rebuild Zelda: A Link to the Past - Co-op, v1.0-beta.1
 
 The source archive in this repository rebuilds the public two-player SA-1 beta. Supply your own headerless 1 MiB US revision 0 cartridge image. The public BPS can be used for a separate comparison after the build.
 
-[Download the SNES source archive](v0.1.0-beta.4-snes-source.tar.xz)
+[Download the SNES source archive](v1.0-beta.1-snes-source.tar.xz)
 
-Archive SHA-256 `49bb94ed4489d86578cb80a203fdb6790e1a5eacae6bd3eda3969e10647fd437`
+Archive SHA-256 `37fda978b94af8646a494ae0232be06ccd5770beb68d0de2a347f206056cde05`
 
 ## Windows build
 
@@ -17,18 +17,18 @@ git clone https://github.com/spannerisms/usdasm.git usdasm
 git -C usdasm checkout --detach bcdd96e96ee092824078754b6192a5b40f1f39ac
 ~~~
 
-Extract the source archive with `tar -xf v0.1.0-beta.4-snes-source.tar.xz` and open the resulting `snes-source` directory. From the extracted directory, run the following command with your local paths. Choose a new output filename and allow about 3 GiB of temporary disk space.
+Extract the source archive with `tar -xf v1.0-beta.1-snes-source.tar.xz` and open the resulting `snes-source` directory. From the extracted directory, run the following command with your local paths. Choose a new output filename and allow about 3 GiB of temporary disk space.
 
 ~~~powershell
-py -3.12 build.py --rom "C:\games\Zelda-USA.sfc" --asar-zip "C:\tools\asar191.zip" --zelda3 "C:\src\zelda3" --usdasm "C:\src\usdasm" --output "C:\games\zelda-coop-beta-4.sfc"
-Get-FileHash "C:\games\zelda-coop-beta-4.sfc" -Algorithm SHA256
+py -3.12 build.py --rom "C:\games\Zelda-USA.sfc" --asar-zip "C:\tools\asar191.zip" --zelda3 "C:\src\zelda3" --usdasm "C:\src\usdasm" --output "C:\games\zelda-coop-1.0-beta-1.sfc"
+Get-FileHash "C:\games\zelda-coop-1.0-beta-1.sfc" -Algorithm SHA256
 ~~~
 
 | File | Bytes | SHA-256 |
 | --- | ---: | --- |
 | US revision 0 input | 1,048,576 | `66871d66be19ad2c34c927d6b14cd8eb6fc3181965b6e517cb361f7316009cfb` |
-| Rebuilt SA-1 beta | 8,388,608 | `a3bb7be5d7089bed00d820997b9589cebf78b519e70dab3650609a2077c7cef2` |
-| Published BPS | 1,327,911 | `545829c15bdca330788c7e957e812a881eb4d946f320a6e858788ead02f2b8ef` |
+| Rebuilt SA-1 beta | 8,388,608 | `394c4a3aa6160257362c74e59c8b5cd007843f1eacef71005ff58f75a4a5942d` |
+| Published BPS | 1,345,764 | `bbd1658f72b1dc7ef642b50caf2e95b0a6aca6990b6c954db61b08260be1837d` |
 
 ## Source layout
 
